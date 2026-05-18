@@ -1,0 +1,17 @@
+{
+    "include": ["src", "templates"],
+
+    "reportMissingImports": "error",
+    "reportMissingTypeStubs": false,
+    "reportUnknownMemberType": false,
+    "reportAny": false,
+    "reportExplicitAny": false,
+    "reportMissingModuleSource": false,
+    "enableTypeIgnoreComments": false,
+    "reportUnnecessaryTypeIgnoreComment": true,
+    "reportUntypedFunctionDecorator": false,
+    "reportImportCycles": false,
+    "pythonVersion": "3.14",
+
+    "venv": ".venv",
+}

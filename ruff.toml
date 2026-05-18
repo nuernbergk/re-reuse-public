@@ -1,0 +1,23 @@
+[lint]
+select = [
+    # pycodestyle
+    "E",
+    # Pyflakes
+    "F",
+    # pyupgrade
+    "UP",
+    # flake8-bugbear
+    "B",
+    # flake8-simplify
+    "SIM",
+    # flake8-comprehensions
+    "C4",
+    # isort
+    "I",
+    # refurb
+    "FURB",
+    # ruff specific
+    "RUF",
+    # numpy
+    "NPY"
+]

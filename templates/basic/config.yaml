@@ -1,0 +1,13 @@
+language: ARM:LE:32:v7
+compiler: default
+vector table:
+  0x0: Reset
+  0x4: UndefinedInstruction
+  0x8: SupervisorCall
+  0xC: PrefetchAbort
+  0x10: DataAbort
+  0x14: NotUsed
+  0x18: IRQ
+  0x1C: FIQ
+epsilon: 5
+coefficients: {}
